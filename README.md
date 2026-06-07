@@ -1,4 +1,3 @@
-# Marketing-Analysis-Dashboard
 # Cross-Channel Marketing Performance Analysis
 ### Improvado Marketing Analyst Technical Assignment
 
